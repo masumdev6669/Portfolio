@@ -66,7 +66,7 @@ const Footer = () => {
 
         <div className="border-t border-slate-700 pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-gray-400 text-sm">
-            © {new Date().getFullYear()} Mahbub Alam Masum. All rights reserved.
+            © 2026 Mahbub Alam Masum. All rights reserved.{" "}
           </p>
           <p className="text-gray-400 text-sm flex items-center gap-1">
             Made with <FiHeart className="text-red-500" /> using Next.js &
